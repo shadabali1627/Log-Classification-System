@@ -1,0 +1,7 @@
+{
+  "Database Connection Error": ".*(Connection refused|Access denied|FATAL: password authentication failed).*",
+  "Null Pointer Exception": ".*(NullPointerException|NoneType object has no attribute).*",
+  "Timeout Error": ".*(TimeoutError|Request timed out|ETIMEDOUT).*",
+  "Disk Space Warning": ".*(Disk full|No space left on device).*",
+  "Memory Error": ".*(OutOfMemoryError|Memory limit exceeded).*"
+}

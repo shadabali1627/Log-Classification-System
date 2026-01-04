@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+scikit-learn
+sentence-transformers
+httpx
+pandas
+numpy
+python-multipart
+python-dotenv

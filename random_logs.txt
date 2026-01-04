@@ -1,0 +1,13 @@
+2024-05-20 10:00:01 User 532 failed to login (password mismatch)
+2024-05-20 10:00:05 Payment gateway timeout for TXN_9883
+2024-05-20 10:00:12 Database connection lost: retrying...
+2024-05-20 10:00:15 Connection Refused at port 8080
+2024-05-20 10:01:00 API rate limit exceeded for IP 192.168.1.5
+2024-05-20 10:01:30 File not foundException: /var/www/config.json
+2024-05-20 10:02:00 Payment declined: Insufficient funds
+2024-05-20 10:03:00 Service 'DataSync' crashed unexpectedly. Stack trace: NullReferenceException...
+2024-05-20 10:03:05 Service 'DataSync' crashed unexpectedly. Stack trace: NullReferenceException...
+2024-05-20 10:03:10 Service 'DataSync' crashed unexpectedly. Stack trace: NullReferenceException...
+2024-05-20 10:04:00 Memory allocation failed in module [VideoProcessor]
+2024-05-20 10:04:15 Memory allocation failed: OutOfMemoryError
+2024-05-20 10:05:00 User 999 login successful
